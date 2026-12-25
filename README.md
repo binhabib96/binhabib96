@@ -1,4 +1,4 @@
-# Mohammed Albalushi
+# Mohammed Habib Albulushi
 
 **Cybersecurity and Network Engineering | Muscat, Oman**
 
